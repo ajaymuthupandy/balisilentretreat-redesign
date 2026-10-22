@@ -9,3 +9,6 @@ next-env.d.ts
 # Local-only: original full-size photos and the UI/UX audit screenshots
 assets-src
 audit
+
+.vercel
+.env*
